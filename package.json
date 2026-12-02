@@ -1,0 +1,28 @@
+{
+  "name": "apron-beam-lab",
+  "version": "2.0.0",
+  "description": "A light pipe cut by the stage opening.",
+  "main": "index.js",
+  "type": "module",
+  "exports": "./index.js",
+  "devDependencies": {
+    "benchmark": "^2.1.4",
+    "eslint": "^9.31.0",
+    "eslint-config-mourner": "^4.1.0"
+  },
+  "files": [],
+  "scripts": {
+    "test": "node test.js",
+    "cov": "node --experimental-test-coverage test.js"
+  },
+  "keywords": [
+    "algorithm",
+    "line",
+    "polyline",
+    "polygon",
+    "geometry",
+    "clip",
+    "geo"
+  ],
+  "license": "ISC"
+}
